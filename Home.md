@@ -4,10 +4,10 @@ Verkefni 1
 
 [Leikur 2](https://github.com/ThordurPalmi/leikForrit1Thordur/tree/main/leikforritun1-2Thordur/leikforritun1-2/Assets/Scripts)
 
-[Video](https://clipchamp.com/watch/zyCLcdOVYLY)
+[Video](https://www.youtube.com/watch?v=-FFfAZ-164M)
 
 Verkefni 2
 
 [Kóði](https://github.com/ThordurPalmi/leikForrit1Thordur/tree/main/leikforritun2Thordur/leikforrThordur/Assets/Scripts)
 
-[Video](https://clipchamp.com/watch/zyCLcdOVYLY)
+[Video](https://www.youtube.com/watch?v=UhP1FBNil1g)
