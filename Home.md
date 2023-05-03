@@ -17,3 +17,9 @@ Verkefni 3
 [Kóði](https://github.com/ThordurPalmi/leikForrit1Thordur/tree/main/Leikforritun3Thodur/Verkefni3/Assets/Scripts)
 
 [Video](https://www.youtube.com/watch?v=4jCaMWLSd88)
+
+Verkefni 4
+
+[Kóði](https://github.com/ThordurPalmi/leikForrit1Thordur/tree/main/Leikforritun4Thordur/verkefni4/Assets/Scripts)
+
+[Video](https://youtu.be/TQx7BpEz3TM)
